@@ -1,0 +1,21 @@
+{
+  "name": "chat-app-tests",
+  "version": "1.0.0",
+  "description": "Playwright tests for chat application",
+  "scripts": {
+    "test": "playwright test --config config/playwright.config.js",
+    "test:chat": "playwright test tests/chat.test.js --config config/playwright.config.js",
+    "test:kafka": "playwright test tests/kafka.test.js --config config/playwright.config.js"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.54.2",
+    "kafkajs": "^2.2.4"
+  },
+  "main": "chat.test.js",
+  "directories": {
+    "test": "tests"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
