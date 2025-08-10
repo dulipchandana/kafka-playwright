@@ -3,13 +3,16 @@
   "version": "1.0.0",
   "description": "Playwright tests for chat application",
   "scripts": {
-    "test": "playwright test --config config/playwright.config.js",
-    "test:chat": "playwright test tests/chat.test.js --config config/playwright.config.js",
-    "test:kafka": "playwright test tests/kafka.test.js --config config/playwright.config.js"
+    "test": "playwright test --config playwright.config.ts",
+    "test:chat": "playwright test tests/chat.test.ts --config playwright.config.ts",
+    "test:kafka": "playwright test tests/kafka.test.ts --config playwright.config.ts",
+    "build": "tsc"
   },
   "devDependencies": {
     "@playwright/test": "^1.54.2",
-    "kafkajs": "^2.2.4"
+    "@types/node": "^24.2.1",
+    "kafkajs": "^2.2.4",
+    "typescript": "^5.9.2"
   },
   "main": "chat.test.js",
   "directories": {
